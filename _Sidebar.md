@@ -14,5 +14,9 @@ Live Server: _[Light weight NPM server for dev](https://www.npmjs.com/package/li
 λ choco install nodejs --version="22.8.0"  
 λ node -v  
 λ npm -v  
+  
+\# _<ins>Live Server installation</ins>_  
+λ npm install -g live-server  
+
 
 
