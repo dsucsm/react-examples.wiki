@@ -17,6 +17,9 @@ Live Server: _[Light weight NPM server for dev](https://www.npmjs.com/package/li
   
 \# _<ins>Live Server installation</ins>_  
 λ npm install -g live-server  
-
+λ live-server --version  
+λ live-server --help  
+  
+\# _<ins>Typescript installation</ins>_  
 
 
