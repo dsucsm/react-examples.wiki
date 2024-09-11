@@ -6,5 +6,6 @@ React: _[Getting Started](https://create-react-app.dev/docs/getting-started)_
 React: _[Icons](https://react-icons.github.io/react-icons/)_  
 React Bootstrap : _[Why React-Bootstrap](https://react-bootstrap.netlify.app/docs/getting-started/why-react-bootstrap)_  
 Bootstrap: _[Quick start](https://getbootstrap.com/docs/5.3/getting-started/introduction/#quick-start)_  
-Typescript: _[Tooling in mins](https://www.typescriptlang.org/docs/handbook/typescript-tooling-in-5-minutes.html)_
+Typescript: _[Tooling in mins](https://www.typescriptlang.org/docs/handbook/typescript-tooling-in-5-minutes.html)_  
+Live Server: _[Light weight NPM server for dev](https://www.npmjs.com/package/live-server)_  
 
