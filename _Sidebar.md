@@ -9,3 +9,10 @@ Bootstrap: _[Quick start](https://getbootstrap.com/docs/5.3/getting-started/intr
 Typescript: _[Tooling in mins](https://www.typescriptlang.org/docs/handbook/typescript-tooling-in-5-minutes.html)_  
 Live Server: _[Light weight NPM server for dev](https://www.npmjs.com/package/live-server)_  
 
+## Setup Commands
+\# _<ins>NPM installation</ins>_  
+λ choco install nodejs --version="22.8.0"  
+λ node -v  
+λ npm -v  
+
+
