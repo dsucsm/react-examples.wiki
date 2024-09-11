@@ -25,6 +25,9 @@ Live Server: _[Light weight NPM server for dev](https://www.npmjs.com/package/li
 λ tsc -v  
 λ tsc --help  
 
-\# _<ins>Vite installation</ins>_   
+\# _<ins>Scaffolding Vite Project</ins>_   
+λ npm create vite@latest  
+  
+\# _<ins>React common commands</ins>_   
 
 
