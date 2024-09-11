@@ -30,7 +30,7 @@ Live Server: _[Light weight NPM server for dev](https://www.npmjs.com/package/li
   
 \# _<ins>React common commands</ins>_   
 λ npm install  _\# install project dependencies_  
-λ npm run dev _\# run local dev for debugging _ 
+λ npm run dev _\# run local dev for debugging _   
 λ npm run build _\# build package for deployment_  
 
 
