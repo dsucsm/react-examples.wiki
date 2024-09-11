@@ -21,5 +21,10 @@ Live Server: _[Light weight NPM server for dev](https://www.npmjs.com/package/li
 λ live-server --help  
   
 \# _<ins>Typescript installation</ins>_  
+λ npm install -g typescript  
+λ tsc -v  
+λ tsc --help  
+
+\# _<ins>Vite installation</ins>_   
 
 
