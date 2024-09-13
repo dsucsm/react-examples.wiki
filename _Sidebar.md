@@ -32,5 +32,10 @@ Live Server: _[Light weight NPM server for dev](https://www.npmjs.com/package/li
 λ npm install  _\# install project dependencies_  
 λ npm run dev _\# run local dev for debugging _   
 λ npm run build _\# build package for deployment_  
+  
+  
+## Fake Rest APIs
+\# __[jsonplaceholder](https://jsonplaceholder.typicode.com/)__    
+\# __[Free API](https://freeapi.miniprojectideas.com/index.html)__  
 
 
